@@ -1,0 +1,4 @@
+Gradio app is live at: http://127.0.0.1:7860/ (HTTP 200)
+Closing server running on port: 7860
+
+ROUGE Evaluation Scores: {'rouge1': 0.6087, 'rouge2': 0.3810, 'rougeL': 0.6087, 'rougeLsum': 0.6087}

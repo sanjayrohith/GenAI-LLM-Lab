@@ -1,0 +1,3 @@
+Generated Caption: two cats sleeping on a couch
+Question: What animals are in the picture?
+Answer: cats

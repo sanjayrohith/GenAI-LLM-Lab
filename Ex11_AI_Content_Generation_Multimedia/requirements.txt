@@ -1,0 +1,6 @@
+transformers>=4.40
+diffusers>=0.27
+torch>=2.0
+accelerate>=0.29
+gTTS>=2.5
+sentencepiece

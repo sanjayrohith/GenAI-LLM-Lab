@@ -1,0 +1,2 @@
+Image generated and saved as generated_city.png
+(512x512 PNG, ~25 denoising steps on GPU at ~2.7 it/s, ~10 seconds total inference time)
