@@ -1,0 +1,11 @@
+Chatbot ready! Type 'quit' to exit.
+
+>> User: Hi, how are you?
+Bot: Hello ! How are you ?
+
+>> User: What can you help me with?
+Bot: I can help you
+
+>> User: Tell me something interesting about AI.
+Bot: We live a hard life
+
