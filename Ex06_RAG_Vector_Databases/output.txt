@@ -1,0 +1,3 @@
+Query: What is RAG in AI?
+Retrieved Context: ['Python is a popular high-level programming language used in AI development.', 'Retrieval-Augmented Generation combines document retrieval with text generation.']
+Answer: combines document retrieval with text generation
