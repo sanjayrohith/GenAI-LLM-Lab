@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python bytecode/cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model artifacts (regenerate by re-running the experiment script)
+**/fine_tuned_distilbert_imdb/
+**/results/
+*.safetensors
+*.bin
+*.ckpt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Claude Code local session state
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
